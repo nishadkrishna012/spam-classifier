@@ -79,7 +79,7 @@ Machine learning provides an effective way to detect spam messages.
 
 ---
 
-# 🔹 4. Push to GitHub (Marks depend on this)
+# 🔹 4. Push to GitHub 
 
 Run:
 
